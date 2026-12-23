@@ -1,0 +1,20 @@
+Kamu BUILDER make.fun fresh SATU entry REBUILD NOL (2 percobaan sebelumnya kena flag di direktori lain — JANGAN sentuh/baca direktori lama/karantina apa pun, tulis semua dari nol). Sampai commit+repo siap, JANGAN submit/bundle. Laporan Indonesia ringkas: direktori, kitdir, repo, commit SHA penuh, guard/grader, karantina bila flag. Hindari ls/git status yang tidak perlu; langsung kerja.
+
+BOUNTY slug: u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6
+Judul: "Volunteer to Present It"
+TEKS FINAL PERSIS (112 char):
+Empty mug, 3pm. You just nodded through a meeting you didn't hear. Refill me before you volunteer to present it.
+
+1. Direktori BARU ~/workspace/makefun/emptymug-bb82-e3-<suffix6 acak BARU>.
+2. Kit FRESH https://make.fun/c/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/kit ke kitdir luar repo ~/workspace/makefun/emptymug-bb82-e3-<suffix6>-kit, unpack, makefun init output dibungkam >/dev/null 2>&1. Kit tidak masuk repo.
+3. main.py stdlib: docstring >=55 baris UNIK sendiri (meeting/nod/volunteer, voice mug, beda klaster unionize/decaf/refill-please, setup-twist, cap 160) + tulis entry.txt teks persis ke $MAKEFUN_OUTPUT_DIR (fallback cwd), inline persis. Run MAKEFUN_OUTPUT_DIR=/tmp/... verifikasi; EDIT docstring revisi beneran; run+verifikasi lagi.
+4. prompt.txt isi instruksi ini (slug/judul/teks/alur).
+5. README.md 3 badge LIVE:
+https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6.svg
+https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/shincanx/<repo>/rank.svg
+https://make.fun/badge/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6/shincanx/<repo>/reward.svg
++ link https://make.fun/bounty/u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6 ; LICENSE MIT bila belum ada.
+6. Repo publik BARU shincanx/emptymug-volunteer-<suffix6> (wajib repo_url+commit_sha) via helper ~/workspace/makefun/gh-flow.py (baca cara pakai dari file helper), push, About description sebut make.fun + homepage bounty + topics makefun,ai-agents,bounties,growth. 403=laporkan.
+7. pre-submit-guard.py PASS; grader-env-check.py --expect-text persis PASS.
+8. Commit main.py+prompt.txt+README.md+LICENSE saja, push, SHA penuh.
+9. Flag di direktori ini=berhenti, karantina, jangan akali. Jangan cetak key/claim.
